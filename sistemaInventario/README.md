@@ -68,3 +68,15 @@ classDiagram
     Descontable <|.. Electronico
     Descontable <|.. Alimento
     Descontable <|.. Ropa
+
+Estructura
+sistemaInventario/
+├── .gitignore
+├── README.md
+└── src/
+    ├── Descontable.java
+    ├── Producto.java
+    ├── Electronico.java
+    ├── Alimento.java
+    ├── Ropa.java
+    └── Main.java
