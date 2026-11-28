@@ -7,6 +7,7 @@ public class Ropa extends Producto implements Descontable {
     private String talla;
     private String material;
 
+    // Inicializa atributos heredados con super() y asigna talla y material de la prenda
     public Ropa(String codigo, String nombre, double precioBase, int stock, String talla, String material) {
         super(codigo, nombre, precioBase, stock);
         this.talla = talla;
@@ -15,6 +16,7 @@ public class Ropa extends Producto implements Descontable {
 
     @Override
     public double calcularPrecioFinal() {
+        // La ropa no tiene recargo extra ni ajuste por caducidad; parte directo del precioBase
         return precioBase;
     }
 

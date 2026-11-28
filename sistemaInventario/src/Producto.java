@@ -11,6 +11,7 @@ public abstract class Producto {
     protected double precioBase;
     protected int stock;
 
+    // Valida datos iniciales e inicializa los atributos comunes de cualquier producto
     public Producto(String codigo, String nombre, double precioBase, int stock) {
         if (precioBase < 0 || stock < 0) {
             throw new IllegalArgumentException("El precio base y el stock no pueden ser negativos.");

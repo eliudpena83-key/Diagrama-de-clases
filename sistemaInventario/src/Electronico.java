@@ -6,6 +6,7 @@
 public class Electronico extends Producto implements Descontable {
     private int mesesGarantia;
 
+    // Inicializa atributos heredados con super() y guarda la garantía propia del producto
     public Electronico(String codigo, String nombre, double precioBase, int stock, int mesesGarantia) {
         super(codigo, nombre, precioBase, stock);
         this.mesesGarantia = mesesGarantia;

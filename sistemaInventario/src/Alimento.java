@@ -6,6 +6,7 @@
 public class Alimento extends Producto implements Descontable {
     private int diasParaCaducar;
 
+    // Inicializa atributos heredados con super() y registra los días restantes de caducidad
     public Alimento(String codigo, String nombre, double precioBase, int stock, int diasParaCaducar) {
         super(codigo, nombre, precioBase, stock);
         this.diasParaCaducar = diasParaCaducar;

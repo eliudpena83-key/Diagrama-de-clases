@@ -24,7 +24,7 @@ public class Main {
         }
         System.out.printf("Valor total del inventario: $%.2f%n%n", valorTotalInventario);
 
-        // Aplicar descuento uniforme mediante la interfaz Descontable
+        // Aplicar descuento uniforme mediante la interfaz Descontable (modifica precioBase en el objeto)
         System.out.println("=== APLICANDO 10% DE DESCUENTO A DESCONTABLES ===");
         for (Producto p : inventario) {
             if (p instanceof Descontable) {
